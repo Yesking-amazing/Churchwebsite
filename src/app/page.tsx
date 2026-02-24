@@ -284,7 +284,7 @@ export default function Home() {
                 <CardTitle className="text-2xl font-playfair">Sunday Service</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-xl font-bold text-accent mb-4 pl-4 border-l-4 border-accent">11:30 AM - 1:00 PM</p>
+                <p className="text-xl font-bold text-accent mb-4 pl-4 border-l-4 border-accent">12:00 PM - 1:30 PM</p>
                 <CardDescription className="text-lg text-muted-foreground">
                   Our main worship service featuring contemporary music, inspiring messages, and communion.
                 </CardDescription>
