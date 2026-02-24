@@ -64,8 +64,8 @@ export default function ContactForm() {
     <Card className="w-full">
       <CardHeader>
         <div className="flex items-center space-x-2">
-          <Mail className="w-6 h-6 text-sky-500" />
-          <CardTitle>Send us a message</CardTitle>
+          <Mail className="w-6 h-6 text-accent" />
+          <CardTitle className="font-playfair text-2xl">Send us a message</CardTitle>
         </div>
         <CardDescription>
           We&apos;d love to hear from you. Send us a message and we&apos;ll respond as soon as possible.
@@ -86,7 +86,7 @@ export default function ContactForm() {
                 <p className="text-sm text-red-500">{errors.name.message}</p>
               )}
             </div>
-            
+
             <div className="space-y-2">
               <Label htmlFor="email">Email *</Label>
               <Input
@@ -143,9 +143,9 @@ export default function ContactForm() {
             </div>
           )}
 
-          <Button 
-            type="submit" 
-            className="w-full bg-sky-400 hover:bg-sky-500"
+          <Button
+            type="submit"
+            className="w-full bg-accent text-accent-foreground hover:bg-accent/90 text-md font-semibold"
             disabled={isSubmitting}
           >
             {isSubmitting ? (
